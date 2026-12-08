@@ -14,27 +14,26 @@ Program 1 Tests
 4. Starting Data: [4, 9, 2, 15, 7] Expected Result: Smallest 2; largest 15
 Actual outputs and results:
 
-Test 1: 
-Test 2: 
-Test 3: 
-Test 4: 
-Random run: 
+Test 1: Same as expected
+Test 2: Same as expected
+Test 3: Same as expected
+Test 4: Same as expected
+Random run: Array values: [24,50,11,77,40] Smallest value: 11, Largest value: 77
 
 Program 2 Tests
-1. Target:        Expected Count:
-2. Target:        Expected Count:
-3. Target:        Expected Count:
-4. Random:
+1. Target: 10       Expected Count: 2
+2. Target: 0      Expected Count: 0
+3. Target: 200      Expected Count: 10
+4. Random: Target 50   Expected Count: 5
 
 The first three tests use:
 [8, 10, 125, 17, 50, 5, 13, 138, 87, 90]
 
 Actual outputs and results:
-Test 1: 
-Test 2: 
-Test 3:
-Test 4: 
-Random run:
+Test 1: Count: 1
+Test 2: Count: 0
+Test 3: Count: 10
+Random run: Target 50, Count: 3
 
 
 Explanation Questions
